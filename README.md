@@ -1,0 +1,1 @@
+# mcpchecker Homebrew Tap
